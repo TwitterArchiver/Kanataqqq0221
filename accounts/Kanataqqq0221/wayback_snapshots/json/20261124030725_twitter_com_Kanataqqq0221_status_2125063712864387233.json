@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1971027114582474752",
+    "conversation_id": "2124926077290365003",
+    "created_at": "2026-11-24T03:07:25.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T04:07:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125063712864387233"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1670364736486252544",
+          "start": 0,
+          "username": "_AbyssEnd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125063712864387233",
+    "in_reply_to_user_id": "1670364736486252544",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124926077290365003",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@_AbyssEnd 我去不早说"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2124926077290365003].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2124926077290365003",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2124926077290365003"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1971027114582474752",
+        "conversation_id": "2124926077290365003",
+        "created_at": "2026-11-24T03:07:25.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:07:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125063712864387233"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1670364736486252544",
+              "start": 0,
+              "username": "_AbyssEnd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125063712864387233",
+        "in_reply_to_user_id": "1670364736486252544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124926077290365003",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@_AbyssEnd 我去不早说"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16179丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2125063712864387233",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 414,
+          "like_count": 3991,
+          "listed_count": 6,
+          "media_count": 573,
+          "tweet_count": 3060
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2023-06-18T09:36:08.000Z",
+        "description": "From Abyss to End",
+        "id": "1670364736486252544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124933637787586613",
+        "name": "_Λbyss/.End",
+        "pinned_tweet_id": "2053518891058667975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1670364736486252544/1779691367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058800756497715202/Tcl6WuH1_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 18,
+          "like_count": 28,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 170
+        },
+        "url": "",
+        "username": "_AbyssEnd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

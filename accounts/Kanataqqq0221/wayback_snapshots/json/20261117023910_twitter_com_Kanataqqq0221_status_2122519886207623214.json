@@ -1,0 +1,377 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122519824760999936",
+        "3_2122519824836493312",
+        "3_2122519825675325440",
+        "3_2122519825654456320",
+        "3_2122519825809575936",
+        "3_2122519825671139328"
+      ]
+    },
+    "author_id": "1971027114582474752",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122519886207623214",
+    "created_at": "2026-11-17T02:39:10.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T03:39:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122519886207623214"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/YWE35gXG9X",
+          "end": 31,
+          "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/1",
+          "media_key": "3_2122519824760999936",
+          "start": 8,
+          "url": "https://t.co/YWE35gXG9X"
+        },
+        {
+          "display_url": "pic.x.com/YWE35gXG9X",
+          "end": 31,
+          "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/2",
+          "media_key": "3_2122519824836493312",
+          "start": 8,
+          "url": "https://t.co/YWE35gXG9X"
+        },
+        {
+          "display_url": "pic.x.com/YWE35gXG9X",
+          "end": 31,
+          "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/3",
+          "media_key": "3_2122519825675325440",
+          "start": 8,
+          "url": "https://t.co/YWE35gXG9X"
+        },
+        {
+          "display_url": "pic.x.com/YWE35gXG9X",
+          "end": 31,
+          "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/4",
+          "media_key": "3_2122519825654456320",
+          "start": 8,
+          "url": "https://t.co/YWE35gXG9X"
+        },
+        {
+          "display_url": "pic.x.com/YWE35gXG9X",
+          "end": 31,
+          "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/5",
+          "media_key": "3_2122519825809575936",
+          "start": 8,
+          "url": "https://t.co/YWE35gXG9X"
+        },
+        {
+          "display_url": "pic.x.com/YWE35gXG9X",
+          "end": 31,
+          "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/6",
+          "media_key": "3_2122519825671139328",
+          "start": 8,
+          "url": "https://t.co/YWE35gXG9X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122519886207623214",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122519824760999936"
+      },
+      {
+        "media_key": "3_2122519824836493312"
+      },
+      {
+        "media_key": "3_2122519825675325440"
+      },
+      {
+        "media_key": "3_2122519825654456320"
+      },
+      {
+        "media_key": "3_2122519825809575936"
+      },
+      {
+        "media_key": "3_2122519825671139328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 3,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我昨天没去学校 https://t.co/YWE35gXG9X"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2122519824760999936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS0iPeakAAogdx.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122519824836493312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS0iPwagAA4Vkn.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122519825675325440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS0iS4aEAAkBJg.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2122519825654456320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS0iSzboAAGvyy.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2122519825809575936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS0iTYakAA16Lv.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2122519825671139328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXS0iS3aMAAz1pd.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122519824760999936",
+            "3_2122519824836493312",
+            "3_2122519825675325440",
+            "3_2122519825654456320",
+            "3_2122519825809575936",
+            "3_2122519825671139328"
+          ]
+        },
+        "author_id": "1971027114582474752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122519886207623214",
+        "created_at": "2026-11-17T02:39:10.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:39:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122519886207623214"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YWE35gXG9X",
+              "end": 31,
+              "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/1",
+              "media_key": "3_2122519824760999936",
+              "start": 8,
+              "url": "https://t.co/YWE35gXG9X"
+            },
+            {
+              "display_url": "pic.x.com/YWE35gXG9X",
+              "end": 31,
+              "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/2",
+              "media_key": "3_2122519824836493312",
+              "start": 8,
+              "url": "https://t.co/YWE35gXG9X"
+            },
+            {
+              "display_url": "pic.x.com/YWE35gXG9X",
+              "end": 31,
+              "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/3",
+              "media_key": "3_2122519825675325440",
+              "start": 8,
+              "url": "https://t.co/YWE35gXG9X"
+            },
+            {
+              "display_url": "pic.x.com/YWE35gXG9X",
+              "end": 31,
+              "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/4",
+              "media_key": "3_2122519825654456320",
+              "start": 8,
+              "url": "https://t.co/YWE35gXG9X"
+            },
+            {
+              "display_url": "pic.x.com/YWE35gXG9X",
+              "end": 31,
+              "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/5",
+              "media_key": "3_2122519825809575936",
+              "start": 8,
+              "url": "https://t.co/YWE35gXG9X"
+            },
+            {
+              "display_url": "pic.x.com/YWE35gXG9X",
+              "end": 31,
+              "expanded_url": "https://x.com/Kanataqqq0221/status/2122519886207623214/photo/6",
+              "media_key": "3_2122519825671139328",
+              "start": 8,
+              "url": "https://t.co/YWE35gXG9X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122519886207623214",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122519824760999936"
+          },
+          {
+            "media_key": "3_2122519824836493312"
+          },
+          {
+            "media_key": "3_2122519825675325440"
+          },
+          {
+            "media_key": "3_2122519825654456320"
+          },
+          {
+            "media_key": "3_2122519825809575936"
+          },
+          {
+            "media_key": "3_2122519825671139328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我昨天没去学校 https://t.co/YWE35gXG9X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16139丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2122519886207623214",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1232,
+          "following_count": 416,
+          "like_count": 3970,
+          "listed_count": 6,
+          "media_count": 566,
+          "tweet_count": 3031
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

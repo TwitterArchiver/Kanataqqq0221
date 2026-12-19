@@ -1,0 +1,567 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124783365945778176"
+      ],
+      "media_source_tweet_id": [
+        "2124783535869268191"
+      ]
+    },
+    "author_id": "1971027114582474752",
+    "conversation_id": "2125037247158497382",
+    "created_at": "2026-11-24T01:22:15.000Z",
+    "display_text_range": [
+      0,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T02:22:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125037247158497382"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2102693378320404480",
+          "start": 3,
+          "username": "mitsumotouu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bxBC9UMKfA",
+          "end": 81,
+          "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/1",
+          "media_key": "3_2124783365945778176",
+          "start": 58,
+          "url": "https://t.co/bxBC9UMKfA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125037247158497382",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124783365945778176"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 436
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124783535869268191",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mitsumotouu: ココアちゃんのSRカットイン全部スクショ！！\nココアちゃんが一番可愛いんよ！！！ https://t.co/bxBC9UMKfA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2124783365945778176",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_NrfbYAAO7GL.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783378314809344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_OZkb0AAi4_x.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783388364288000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_O_AasAAJs2x.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783399307231232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_PnxawAAbXh7.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783410505986048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_QRfaMAA80Mb.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783420295524352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_Q19asAAWK4o.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783429778919424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_RZSb0AAduGG.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783439497121792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_R9fb0AA72fl.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783447864692736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_Scqa0AAU9Nl.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783459621376001",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_TIdbkAE7u0E.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783480752250880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_UXLbIAA4-Bx.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783493389684736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_VGQbEAAfuXj.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783506509479936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_V3IbQAARJdu.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2124783523601264641",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy_W2zbMAEjh5q.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124783365945778176"
+          ],
+          "media_source_tweet_id": [
+            "2124783535869268191"
+          ]
+        },
+        "author_id": "1971027114582474752",
+        "conversation_id": "2125037247158497382",
+        "created_at": "2026-11-24T01:22:15.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T02:22:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125037247158497382"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2102693378320404480",
+              "start": 3,
+              "username": "mitsumotouu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 81,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/1",
+              "media_key": "3_2124783365945778176",
+              "start": 58,
+              "url": "https://t.co/bxBC9UMKfA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125037247158497382",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124783365945778176"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 436
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124783535869268191",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mitsumotouu: ココアちゃんのSRカットイン全部スクショ！！\nココアちゃんが一番可愛いんよ！！！ https://t.co/bxBC9UMKfA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124783365945778176",
+            "3_2124783378314809344",
+            "3_2124783388364288000",
+            "3_2124783399307231232",
+            "3_2124783410505986048",
+            "3_2124783420295524352",
+            "3_2124783429778919424",
+            "3_2124783439497121792",
+            "3_2124783447864692736",
+            "3_2124783459621376001",
+            "3_2124783480752250880",
+            "3_2124783493389684736",
+            "3_2124783506509479936",
+            "3_2124783523601264641"
+          ]
+        },
+        "author_id": "2102693378320404480",
+        "conversation_id": "2124783535869268191",
+        "created_at": "2026-11-23T08:34:06.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T09:34:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124783535869268191"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/1",
+              "media_key": "3_2124783365945778176",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/2",
+              "media_key": "3_2124783378314809344",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/3",
+              "media_key": "3_2124783388364288000",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/4",
+              "media_key": "3_2124783399307231232",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/5",
+              "media_key": "3_2124783410505986048",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/6",
+              "media_key": "3_2124783420295524352",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/7",
+              "media_key": "3_2124783429778919424",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/8",
+              "media_key": "3_2124783439497121792",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/9",
+              "media_key": "3_2124783447864692736",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/10",
+              "media_key": "3_2124783459621376001",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/11",
+              "media_key": "3_2124783480752250880",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/12",
+              "media_key": "3_2124783493389684736",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/13",
+              "media_key": "3_2124783506509479936",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            },
+            {
+              "display_url": "pic.x.com/bxBC9UMKfA",
+              "end": 64,
+              "expanded_url": "https://x.com/mitsumotouu/status/2124783535869268191/photo/14",
+              "media_key": "3_2124783523601264641",
+              "start": 41,
+              "url": "https://t.co/bxBC9UMKfA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124783535869268191",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124783365945778176"
+          },
+          {
+            "media_key": "3_2124783378314809344"
+          },
+          {
+            "media_key": "3_2124783388364288000"
+          },
+          {
+            "media_key": "3_2124783399307231232"
+          },
+          {
+            "media_key": "3_2124783410505986048"
+          },
+          {
+            "media_key": "3_2124783420295524352"
+          },
+          {
+            "media_key": "3_2124783429778919424"
+          },
+          {
+            "media_key": "3_2124783439497121792"
+          },
+          {
+            "media_key": "3_2124783447864692736"
+          },
+          {
+            "media_key": "3_2124783459621376001"
+          },
+          {
+            "media_key": "3_2124783480752250880"
+          },
+          {
+            "media_key": "3_2124783493389684736"
+          },
+          {
+            "media_key": "3_2124783506509479936"
+          },
+          {
+            "media_key": "3_2124783523601264641"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2785,
+          "impression_count": 291469,
+          "like_count": 6199,
+          "quote_count": 40,
+          "reply_count": 7,
+          "retweet_count": 436
+        },
+        "reply_settings": "everyone",
+        "text": "ココアちゃんのSRカットイン全部スクショ！！\nココアちゃんが一番可愛いんよ！！！ https://t.co/bxBC9UMKfA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16179丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2125037247158497382",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 414,
+          "like_count": 3991,
+          "listed_count": 6,
+          "media_count": 573,
+          "tweet_count": 3058
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T09:42:34.000Z",
+        "description": "麻雀ファイトガール用垢\nココアちゃんと長縄まりあちゃん最推し\n時々サブでマジルとイッパツも使ってます",
+        "id": "2102693378320404480",
+        "is_identity_verified": false,
+        "location": "徳島",
+        "most_recent_tweet_id": "2124849826265514381",
+        "name": "ミツモトユウU",
+        "pinned_tweet_id": "2124783535869268191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102693378320404480/1790156851",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102696550392889344/zPVmeb8s_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 75,
+          "like_count": 750,
+          "listed_count": 1,
+          "media_count": 210,
+          "tweet_count": 896
+        },
+        "url": "",
+        "username": "mitsumotouu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

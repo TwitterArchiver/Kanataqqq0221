@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112503845964468224"
+      ],
+      "media_source_tweet_id": [
+        "2112504051623690392"
+      ]
+    },
+    "author_id": "1971027114582474752",
+    "conversation_id": "2112528475219435934",
+    "created_at": "2026-10-20T12:56:52.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T13:56:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112528475219435934"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 29,
+          "tag": "OC"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1176946791415087104",
+          "start": 3,
+          "username": "EchanisEnicha"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/bgnUBZBC88",
+          "end": 56,
+          "expanded_url": "https://x.com/EchanisEnicha/status/2112504051623690392/photo/1",
+          "media_key": "3_2112503845964468224",
+          "start": 33,
+          "url": "https://t.co/bgnUBZBC88"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112528475219435934",
+    "lang": "ca",
+    "media_metadata": [
+      {
+        "media_key": "3_2112503845964468224"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 101
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112504051623690392",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EchanisEnicha: FLUiDress\n＃OC https://t.co/bgnUBZBC88"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3650,
+        "media_key": "3_2112503845964468224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEfDi1b0AAMWop.jpg",
+        "width": 1684
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112503845964468224"
+          ],
+          "media_source_tweet_id": [
+            "2112504051623690392"
+          ]
+        },
+        "author_id": "1971027114582474752",
+        "conversation_id": "2112528475219435934",
+        "created_at": "2026-10-20T12:56:52.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:56:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112528475219435934"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "OC"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1176946791415087104",
+              "start": 3,
+              "username": "EchanisEnicha"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bgnUBZBC88",
+              "end": 56,
+              "expanded_url": "https://x.com/EchanisEnicha/status/2112504051623690392/photo/1",
+              "media_key": "3_2112503845964468224",
+              "start": 33,
+              "url": "https://t.co/bgnUBZBC88"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112528475219435934",
+        "lang": "ca",
+        "media_metadata": [
+          {
+            "media_key": "3_2112503845964468224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 101
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112504051623690392",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EchanisEnicha: FLUiDress\n＃OC https://t.co/bgnUBZBC88"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112503845964468224"
+          ]
+        },
+        "author_id": "1176946791415087104",
+        "conversation_id": "2112504051623690392",
+        "created_at": "2026-10-20T11:19:48.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:19:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112504051623690392"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 10,
+              "tag": "OC"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/bgnUBZBC88",
+              "end": 37,
+              "expanded_url": "https://x.com/EchanisEnicha/status/2112504051623690392/photo/1",
+              "media_key": "3_2112503845964468224",
+              "start": 14,
+              "url": "https://t.co/bgnUBZBC88"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112504051623690392",
+        "lang": "ca",
+        "media_metadata": [
+          {
+            "media_key": "3_2112503845964468224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 177,
+          "impression_count": 10683,
+          "like_count": 1321,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 101
+        },
+        "reply_settings": "everyone",
+        "text": "FLUiDress\n＃OC https://t.co/bgnUBZBC88"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16139丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2112528475219435934",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099279016662532096/UAny72Di_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1071,
+          "following_count": 413,
+          "like_count": 3821,
+          "listed_count": 5,
+          "media_count": 528,
+          "tweet_count": 2866
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-25T19:49:25.000Z",
+        "description": "Design：｢@zentreya｣｢#アニマサーキット｣\nOriginal：｢HORiZONDOLLS｣｢BEASTECH｣｢ThermoALTER｣｢TETRABiND｣\nShop：https://t.co/WJl3WgeaG4\nFANBOX：https://t.co/NrX4yDbKGh",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 28,
+                "start": 19,
+                "tag": "アニマサーキット"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 17,
+                "start": 8,
+                "username": "zentreya"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "echanisshop.booth.pm",
+                "end": 116,
+                "expanded_url": "http://echanisshop.booth.pm",
+                "start": 93,
+                "url": "https://t.co/WJl3WgeaG4"
+              },
+              {
+                "display_url": "echanisenicha.fanbox.cc",
+                "end": 147,
+                "expanded_url": "https://echanisenicha.fanbox.cc/",
+                "start": 124,
+                "url": "https://t.co/NrX4yDbKGh"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/EchanisEnicha",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/EchanisEnicha",
+                "start": 0,
+                "url": "https://t.co/9dibeuVsYX"
+              }
+            ]
+          }
+        },
+        "id": "1176946791415087104",
+        "is_identity_verified": false,
+        "location": "無断転載　AI学習禁止",
+        "most_recent_tweet_id": "2112504051623690392",
+        "name": "エカニス・エニカ🅾️",
+        "pinned_tweet_id": "2092130458268238003",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1176946791415087104/1637773437",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980933671822471168/nlMzaWjX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 244676,
+          "following_count": 433,
+          "like_count": 964,
+          "listed_count": 1624,
+          "media_count": 841,
+          "tweet_count": 1268
+        },
+        "url": "https://t.co/9dibeuVsYX",
+        "username": "EchanisEnicha",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

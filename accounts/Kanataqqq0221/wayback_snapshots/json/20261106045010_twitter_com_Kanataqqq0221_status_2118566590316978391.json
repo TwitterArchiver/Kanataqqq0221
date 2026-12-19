@@ -1,0 +1,575 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1971027114582474752",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A Video Game Publisher like 'Activision'",
+          "id": "78",
+          "name": "Video Game Publisher"
+        },
+        "entity": {
+          "description": "Konami",
+          "id": "989942287638478849",
+          "name": "Konami"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Konami",
+          "id": "989942287638478849",
+          "name": "Konami"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Video Game Publisher",
+          "id": "1070028312276127746",
+          "name": "Game development"
+        }
+      }
+    ],
+    "conversation_id": "2118566590316978391",
+    "created_at": "2026-11-06T04:50:10.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T05:50:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118566590316978391"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "461658450",
+          "start": 3,
+          "username": "SOUNDVOLTEX573"
+        },
+        {
+          "end": 68,
+          "id": "1835832844670971904",
+          "start": 60,
+          "username": "573Kuji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118566590316978391",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 866
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118259305317314605",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SOUNDVOLTEX573: ∫(*σ-σ)∫ふふ…夜の嵐がこわい？\n『コナミ プレミアムくじ ONLINE @573Kuji 』より『SOUND VOLTEXくじ2』が11/6より登場よ。\n豪華タペストリーをはじめ、ここでしか手に入らないアイテムが勢揃いね…！\n川*…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1670,
+        "media_key": "3_2118259154808958976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWRenCbcAAvgAr.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1971027114582474752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "description": "Konami",
+              "id": "989942287638478849",
+              "name": "Konami"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Konami",
+              "id": "989942287638478849",
+              "name": "Konami"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          }
+        ],
+        "conversation_id": "2118566590316978391",
+        "created_at": "2026-11-06T04:50:10.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T05:50:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118566590316978391"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "461658450",
+              "start": 3,
+              "username": "SOUNDVOLTEX573"
+            },
+            {
+              "end": 68,
+              "id": "1835832844670971904",
+              "start": 60,
+              "username": "573Kuji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118566590316978391",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 866
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118259305317314605",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SOUNDVOLTEX573: ∫(*σ-σ)∫ふふ…夜の嵐がこわい？\n『コナミ プレミアムくじ ONLINE @573Kuji 』より『SOUND VOLTEXくじ2』が11/6より登場よ。\n豪華タペストリーをはじめ、ここでしか手に入らないアイテムが勢揃いね…！\n川*…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118259154808958976"
+          ]
+        },
+        "author_id": "461658450",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A Video Game Publisher like 'Activision'",
+              "id": "78",
+              "name": "Video Game Publisher"
+            },
+            "entity": {
+              "description": "Konami",
+              "id": "989942287638478849",
+              "name": "Konami"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Konami",
+              "id": "989942287638478849",
+              "name": "Konami"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Video Game Publisher",
+              "id": "1070028312276127746",
+              "name": "Game development"
+            }
+          }
+        ],
+        "conversation_id": "2118259305317314605",
+        "created_at": "2026-11-05T08:29:08.000Z",
+        "display_text_range": [
+          0,
+          179
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:29:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118259305317314605"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 173,
+              "start": 162,
+              "tag": "コナミプレミアムくじ"
+            },
+            {
+              "end": 179,
+              "start": 174,
+              "tag": "SDVX"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 48,
+              "id": "1835832844670971904",
+              "start": 40,
+              "username": "573Kuji"
+            }
+          ],
+          "urls": [
+            {
+              "description": "SOUND VOLTEXくじの第2弾が登場！今回も豪華な描き下ろしイラストを使用し、SOUND VOLTEXで出したことのないグッズも多数ラインアップしています！",
+              "display_url": "premiumkuji.konami.net/lp/sdvx2/index…",
+              "end": 161,
+              "expanded_url": "https://premiumkuji.konami.net/lp/sdvx2/index.html",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2118252367443574784/R1UDGflY?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2118252367443574784/R1UDGflY?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 138,
+              "status": 200,
+              "title": "SOUND VOLTEXくじ2",
+              "unwound_url": "https://premiumkuji.konami.net/lp/sdvx2/index.html",
+              "url": "https://t.co/uNL4Ynhuc4"
+            },
+            {
+              "display_url": "pic.x.com/zydiVPkb40",
+              "end": 203,
+              "expanded_url": "https://x.com/SOUNDVOLTEX573/status/2118259305317314605/photo/1",
+              "media_key": "3_2118259154808958976",
+              "start": 180,
+              "url": "https://t.co/zydiVPkb40"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118259305317314605",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118259154808958976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 528,
+          "impression_count": 152844,
+          "like_count": 2100,
+          "quote_count": 293,
+          "reply_count": 3,
+          "retweet_count": 866
+        },
+        "reply_settings": "everyone",
+        "text": "∫(*σ-σ)∫ふふ…夜の嵐がこわい？\n『コナミ プレミアムくじ ONLINE @573Kuji 』より『SOUND VOLTEXくじ2』が11/6より登場よ。\n豪華タペストリーをはじめ、ここでしか手に入らないアイテムが勢揃いね…！\n川*＇ｖ＇)〆ふふ…悪い狼はどこかしら？\nhttps://t.co/uNL4Ynhuc4 #コナミプレミアムくじ #SDVX https://t.co/zydiVPkb40"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16139丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2118566590316978391",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1224,
+          "following_count": 414,
+          "like_count": 3936,
+          "listed_count": 6,
+          "media_count": 553,
+          "tweet_count": 2985
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-01-12T01:38:35.000Z",
+        "description": "KONAMIの最新音楽ゲーム「SOUND VOLTEX」公式アカウントです。\nさっそくフォローしてSOUND VOLTEXの最新情報をゲットしよう！\n※これはKONAMIが運営する公式アカウントです。KONAMIのSNS利用方針 https://t.co/CWk041JLL8",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "konami.jp/3iV7XCY",
+                "end": 138,
+                "expanded_url": "https://konami.jp/3iV7XCY",
+                "start": 115,
+                "url": "https://t.co/CWk041JLL8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "p.eagate.573.jp/game/sdvx/",
+                "end": 23,
+                "expanded_url": "https://p.eagate.573.jp/game/sdvx/",
+                "start": 0,
+                "url": "https://t.co/4BIyKUyEdh"
+              }
+            ]
+          }
+        },
+        "id": "461658450",
+        "is_identity_verified": false,
+        "location": "コンソール＝ネメシス",
+        "most_recent_tweet_id": "2118547185159807405",
+        "name": "SOUND VOLTEX STAFF",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/461658450/1766139135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2001958745958649856/vFG-V_nr_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118866,
+          "following_count": 26,
+          "like_count": 12,
+          "listed_count": 1858,
+          "media_count": 2621,
+          "tweet_count": 5384
+        },
+        "url": "https://t.co/4BIyKUyEdh",
+        "username": "SOUNDVOLTEX573",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-17T00:08:59.000Z",
+        "description": "コナミ プレミアムくじ ONLINEの公式アカウントです。ここでしか手に入らないオリジナル景品が続々登場！本アカウントに関するお問い合わせはKONAMIお客様相談室までお願いします。【KONAMIのSNS利用方針】https://t.co/SMZqZmYqBX",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "konami.jp/3iV7XCY",
+                "end": 130,
+                "expanded_url": "https://konami.jp/3iV7XCY",
+                "start": 107,
+                "url": "https://t.co/SMZqZmYqBX"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "premiumkuji.konami.net",
+                "end": 23,
+                "expanded_url": "https://premiumkuji.konami.net/",
+                "start": 0,
+                "url": "https://t.co/21kAAyFSRp"
+              }
+            ]
+          }
+        },
+        "id": "1835832844670971904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118561016506454418",
+        "name": "コナミ プレミアムくじ ONLINE",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1835832844670971904/1726830052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2075421944837718016/zNWPu3lg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44939,
+          "following_count": 41,
+          "like_count": 14,
+          "listed_count": 60,
+          "media_count": 2254,
+          "tweet_count": 2364
+        },
+        "url": "https://t.co/21kAAyFSRp",
+        "username": "573Kuji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

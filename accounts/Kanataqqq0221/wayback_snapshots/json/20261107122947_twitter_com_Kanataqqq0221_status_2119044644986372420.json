@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1971027114582474752",
+    "conversation_id": "2118277875556311455",
+    "created_at": "2026-11-07T12:29:47.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T13:29:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119044644986372420"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2021888357786177536",
+          "start": 0,
+          "username": "bai_qian63563"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119044644986372420",
+    "in_reply_to_user_id": "2021888357786177536",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118277875556311455",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@bai_qian63563 老公"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118277856874967040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWifNqbsAAA7lH.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1971027114582474752",
+        "conversation_id": "2118277875556311455",
+        "created_at": "2026-11-07T12:29:47.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:29:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119044644986372420"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2021888357786177536",
+              "start": 0,
+              "username": "bai_qian63563"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119044644986372420",
+        "in_reply_to_user_id": "2021888357786177536",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118277875556311455",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bai_qian63563 老公"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118277856874967040"
+          ]
+        },
+        "author_id": "2021888357786177536",
+        "conversation_id": "2118277875556311455",
+        "created_at": "2026-11-05T09:42:55.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:42:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118277875556311455"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SHAV6993o9",
+              "end": 23,
+              "expanded_url": "https://x.com/bai_qian63563/status/2118277875556311455/photo/1",
+              "media_key": "3_2118277856874967040",
+              "start": 0,
+              "url": "https://t.co/SHAV6993o9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118277875556311455",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118277856874967040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 895,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/SHAV6993o9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16139丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2119044644986372420",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1228,
+          "following_count": 414,
+          "like_count": 3947,
+          "listed_count": 6,
+          "media_count": 554,
+          "tweet_count": 2989
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-12T10:05:38.000Z",
+        "description": "＝白千 丨18歳丨私は絵を描くことが好きです(›´ω`‹ )丨日本語苦手、英語&中國語OK😭 | 🚫ai丨互fo大歡迎！",
+        "id": "2021888357786177536",
+        "is_identity_verified": false,
+        "location": "月球🌙",
+        "most_recent_tweet_id": "2119043438868111581",
+        "name": "白千",
+        "pinned_tweet_id": "2103679102494691435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021888357786177536/1790292038",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043134794868092928/J-7qPaJy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 190,
+          "following_count": 195,
+          "like_count": 854,
+          "listed_count": 1,
+          "media_count": 106,
+          "tweet_count": 535
+        },
+        "url": "",
+        "username": "bai_qian63563",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1971027114582474752",
+    "conversation_id": "2117857879021777304",
+    "created_at": "2026-11-04T23:51:07.000Z",
+    "display_text_range": [
+      24,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T00:51:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118128943345840624"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1308810907049365504",
+          "start": 0,
+          "username": "mrwoo02"
+        },
+        {
+          "end": 23,
+          "id": "921052884766040064",
+          "start": 9,
+          "username": "salty_saltify"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118128943345840624",
+    "in_reply_to_user_id": "1308810907049365504",
+    "lang": "no",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118127683674730900",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mrwoo02 @salty_saltify nenene。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1971027114582474752",
+        "conversation_id": "2117857879021777304",
+        "created_at": "2026-11-04T23:51:07.000Z",
+        "display_text_range": [
+          24,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:51:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118128943345840624"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1308810907049365504",
+              "start": 0,
+              "username": "mrwoo02"
+            },
+            {
+              "end": 23,
+              "id": "921052884766040064",
+              "start": 9,
+              "username": "salty_saltify"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118128943345840624",
+        "in_reply_to_user_id": "1308810907049365504",
+        "lang": "no",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118127683674730900",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mrwoo02 @salty_saltify nenene。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1308810907049365504",
+        "conversation_id": "2117857879021777304",
+        "created_at": "2026-11-04T23:46:07.000Z",
+        "display_text_range": [
+          30,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:46:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118127683674730900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1971027114582474752",
+              "start": 0,
+              "username": "Kanataqqq0221"
+            },
+            {
+              "end": 29,
+              "id": "921052884766040064",
+              "start": 15,
+              "username": "salty_saltify"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118127683674730900",
+        "in_reply_to_user_id": "1971027114582474752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118114317317071188",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kanataqqq0221 @salty_saltify 就在等这个（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16139丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2118128943345840624",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1222,
+          "following_count": 413,
+          "like_count": 3939,
+          "listed_count": 6,
+          "media_count": 551,
+          "tweet_count": 2978
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-09-23T16:50:20.000Z",
+        "description": "初次见面，这里是小吴！\n请多指教啦",
+        "id": "1308810907049365504",
+        "is_identity_verified": false,
+        "location": "中华人民共和国",
+        "most_recent_tweet_id": "2118127683674730900",
+        "name": "MrWoo_11",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1308810907049365504/1614186224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1966211000300089344/FDsMch0V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 355,
+          "like_count": 3220,
+          "listed_count": 1,
+          "media_count": 18,
+          "tweet_count": 296
+        },
+        "url": "",
+        "username": "mrwoo02",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-10-19T16:38:14.000Z",
+        "description": "maimai/頭文字D player, KOP 4&6 海外優勝",
+        "id": "921052884766040064",
+        "is_identity_verified": false,
+        "location": "Singapore",
+        "most_recent_tweet_id": "2117857879021777304",
+        "name": "Saltify",
+        "pinned_tweet_id": "1893882273646149971",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/921052884766040064/1784393364",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2001203555399819266/s5odechu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6797,
+          "following_count": 472,
+          "like_count": 7850,
+          "listed_count": 6,
+          "media_count": 1139,
+          "tweet_count": 2744
+        },
+        "url": "",
+        "username": "salty_saltify",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

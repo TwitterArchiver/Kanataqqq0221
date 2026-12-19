@@ -1,0 +1,388 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1971027114582474752",
+    "conversation_id": "2124580257076523217",
+    "created_at": "2026-11-23T08:55:34.000Z",
+    "display_text_range": [
+      13,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T09:55:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124788937994699224"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1919090536180600832",
+          "start": 0,
+          "username": "dokigirlluv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124788937994699224",
+    "in_reply_to_user_id": "1919090536180600832",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124580257076523217",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dokigirlluv ❓"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124580246133649408",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwGejObsAACD3F.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124580246137774080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwGejPaoAAa8Th.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124580246121050112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwGejLbcAAZ65z.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124580246137786368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwGejPa0AASs0b.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2124580246129422336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwGejNbMAALIfV.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124580246158733312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwGejUacAAnjTB.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1971027114582474752",
+        "conversation_id": "2124580257076523217",
+        "created_at": "2026-11-23T08:55:34.000Z",
+        "display_text_range": [
+          13,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T09:55:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124788937994699224"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1919090536180600832",
+              "start": 0,
+              "username": "dokigirlluv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124788937994699224",
+        "in_reply_to_user_id": "1919090536180600832",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124580257076523217",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dokigirlluv ❓"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124580246133649408",
+            "3_2124580246137774080",
+            "3_2124580246121050112",
+            "3_2124580246137786368",
+            "3_2124580246129422336",
+            "3_2124580246158733312"
+          ]
+        },
+        "author_id": "1919090536180600832",
+        "conversation_id": "2124580257076523217",
+        "created_at": "2026-11-22T19:06:20.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T20:06:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124580257076523217"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ViWicbe99E",
+              "end": 46,
+              "expanded_url": "https://x.com/dokigirlluv/status/2124580257076523217/photo/1",
+              "media_key": "3_2124580246133649408",
+              "start": 23,
+              "url": "https://t.co/ViWicbe99E"
+            },
+            {
+              "display_url": "pic.x.com/ViWicbe99E",
+              "end": 46,
+              "expanded_url": "https://x.com/dokigirlluv/status/2124580257076523217/photo/2",
+              "media_key": "3_2124580246137774080",
+              "start": 23,
+              "url": "https://t.co/ViWicbe99E"
+            },
+            {
+              "display_url": "pic.x.com/ViWicbe99E",
+              "end": 46,
+              "expanded_url": "https://x.com/dokigirlluv/status/2124580257076523217/photo/3",
+              "media_key": "3_2124580246121050112",
+              "start": 23,
+              "url": "https://t.co/ViWicbe99E"
+            },
+            {
+              "display_url": "pic.x.com/ViWicbe99E",
+              "end": 46,
+              "expanded_url": "https://x.com/dokigirlluv/status/2124580257076523217/photo/4",
+              "media_key": "3_2124580246137786368",
+              "start": 23,
+              "url": "https://t.co/ViWicbe99E"
+            },
+            {
+              "display_url": "pic.x.com/ViWicbe99E",
+              "end": 46,
+              "expanded_url": "https://x.com/dokigirlluv/status/2124580257076523217/photo/5",
+              "media_key": "3_2124580246129422336",
+              "start": 23,
+              "url": "https://t.co/ViWicbe99E"
+            },
+            {
+              "display_url": "pic.x.com/ViWicbe99E",
+              "end": 46,
+              "expanded_url": "https://x.com/dokigirlluv/status/2124580257076523217/photo/6",
+              "media_key": "3_2124580246158733312",
+              "start": 23,
+              "url": "https://t.co/ViWicbe99E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124580257076523217",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124580246133649408"
+          },
+          {
+            "media_key": "3_2124580246137774080"
+          },
+          {
+            "media_key": "3_2124580246121050112"
+          },
+          {
+            "media_key": "3_2124580246137786368"
+          },
+          {
+            "media_key": "3_2124580246129422336"
+          },
+          {
+            "media_key": "3_2124580246158733312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 13084,
+          "like_count": 51,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "原味内裤丝袜 私信问价 包含不同场景使用过的 https://t.co/ViWicbe99E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16179丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2124788937994699224",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1234,
+          "following_count": 414,
+          "like_count": 3990,
+          "listed_count": 6,
+          "media_count": 572,
+          "tweet_count": 3056
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-04T18:03:42.000Z",
+        "description": "doki girl https://t.co/k2PgJQzyvq\n好友位199 购买请私信我",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/sophiasssophia1",
+                "end": 33,
+                "expanded_url": "https://t.me/sophiasssophia1",
+                "start": 10,
+                "url": "https://t.co/k2PgJQzyvq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/sophia1jia?stk…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/sophia1jia?stkn=MXdyYjB5a3NwaGhraQ%3D%3D&utm_source=qr",
+                "start": 0,
+                "url": "https://t.co/oLYXCywCmM"
+              }
+            ]
+          }
+        },
+        "id": "1919090536180600832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124615479029628944",
+        "name": "Sophia",
+        "pinned_tweet_id": "2121921876058624113",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1919090536180600832/1781032386",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123541360238284800/EvSo53t4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26441,
+          "following_count": 44,
+          "like_count": 2046,
+          "listed_count": 6,
+          "media_count": 311,
+          "tweet_count": 783
+        },
+        "url": "https://t.co/oLYXCywCmM",
+        "username": "dokigirlluv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1971027114582474752",
+    "conversation_id": "2124141516881080743",
+    "created_at": "2026-11-21T20:39:05.000Z",
+    "display_text_range": [
+      12,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T21:39:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124241209678074275"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1963791319547179008",
+          "start": 0,
+          "username": "SanMu70606"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124241209678074275",
+    "in_reply_to_user_id": "1963791319547179008",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124141516881080743",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SanMu70606 🥲我好像找到我一畫貧乳就翻車的原因了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1971027114582474752",
+        "conversation_id": "2124141516881080743",
+        "created_at": "2026-11-21T20:39:05.000Z",
+        "display_text_range": [
+          12,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T21:39:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124241209678074275"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1963791319547179008",
+              "start": 0,
+              "username": "SanMu70606"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124241209678074275",
+        "in_reply_to_user_id": "1963791319547179008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124141516881080743",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SanMu70606 🥲我好像找到我一畫貧乳就翻車的原因了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1963791319547179008",
+        "conversation_id": "2124141516881080743",
+        "created_at": "2026-11-21T14:02:56.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T15:02:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124141516881080743"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124141516881080743",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 250,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "人画不出自己没有的东西，就像我画不出胸大的姐姐😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16139丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2124241209678074275",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1232,
+          "following_count": 414,
+          "like_count": 3983,
+          "listed_count": 6,
+          "media_count": 570,
+          "tweet_count": 3047
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-05T02:28:44.000Z",
+        "description": "English /日本語 /中文/全部OK\n絵を描き始めたばかりで、これからよろしく🤧",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vrchat.com/home/user/usr_…",
+                "end": 23,
+                "expanded_url": "https://vrchat.com/home/user/usr_12f85c52-09b8-45f4-b972-e493d121b524",
+                "start": 0,
+                "url": "https://t.co/2DzsALqg4N"
+              }
+            ]
+          }
+        },
+        "id": "1963791319547179008",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124192388839334051",
+        "name": "KURUKU",
+        "pinned_tweet_id": "2062484400198259143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1963791319547179008/1787619692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2042646764650639360/dD_LAJZL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 474,
+          "following_count": 98,
+          "like_count": 343,
+          "listed_count": 2,
+          "media_count": 125,
+          "tweet_count": 440
+        },
+        "url": "https://t.co/2DzsALqg4N",
+        "username": "SanMu70606",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

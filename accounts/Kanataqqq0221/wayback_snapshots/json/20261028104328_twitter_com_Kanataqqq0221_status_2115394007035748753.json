@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1971027114582474752",
+    "conversation_id": "2115014080264315350",
+    "created_at": "2026-10-28T10:43:28.000Z",
+    "display_text_range": [
+      12,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T11:43:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115394007035748753"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1284002457186516993",
+          "start": 0,
+          "username": "hamiyamiko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115394007035748753",
+    "in_reply_to_user_id": "1284002457186516993",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115274561948377117",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hamiyamiko 好———TT会尝试的！谢谢你！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1971027114582474752",
+        "conversation_id": "2115014080264315350",
+        "created_at": "2026-10-28T10:43:28.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:43:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115394007035748753"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1284002457186516993",
+              "start": 0,
+              "username": "hamiyamiko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115394007035748753",
+        "in_reply_to_user_id": "1284002457186516993",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115274561948377117",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hamiyamiko 好———TT会尝试的！谢谢你！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1284002457186516993",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2115014080264315350",
+        "created_at": "2026-10-28T02:48:50.000Z",
+        "display_text_range": [
+          15,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:48:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115274561948377117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1971027114582474752",
+              "start": 0,
+              "username": "Kanataqqq0221"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115274561948377117",
+        "in_reply_to_user_id": "1971027114582474752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 289,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115014080264315350",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kanataqqq0221 每隔一两天出去运动一下比较好呢，对身体健康也有好处"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-25T01:41:12.000Z",
+        "description": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16139丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 116,
+                "start": 103,
+                "tag": "Kam1zuk1_art"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 136,
+                "start": 120,
+                "username": "sanwenyuynewnas"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/120006350",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/120006350",
+                "start": 0,
+                "url": "https://t.co/aKrTSIxMvD"
+              }
+            ]
+          }
+        },
+        "id": "1971027114582474752",
+        "is_identity_verified": false,
+        "location": "三文魚の部屋",
+        "most_recent_tweet_id": "2115394007035748753",
+        "name": "Kanataqかなたく＊滅3rd BOT",
+        "pinned_tweet_id": "2102379208341331995",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971027114582474752/1788403123",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1163,
+          "following_count": 413,
+          "like_count": 3911,
+          "listed_count": 5,
+          "media_count": 538,
+          "tweet_count": 2943
+        },
+        "url": "https://t.co/aKrTSIxMvD",
+        "username": "Kanataqqq0221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-17T05:50:19.000Z",
+        "description": "ꕤふつうの絵描き　コスプレは趣味\n中文/日本語 OK \nご連絡✉️hamiyamiko@foxmail.com\nfanbox：https://t.co/EAr981u5b8\nご依頼→VGen：https://t.co/cVptnFa5Zw",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "hamiya.fanbox.cc",
+                "end": 86,
+                "expanded_url": "https://hamiya.fanbox.cc/",
+                "start": 63,
+                "url": "https://t.co/EAr981u5b8"
+              },
+              {
+                "display_url": "vgen.co/LumikNivvy",
+                "end": 119,
+                "expanded_url": "https://vgen.co/LumikNivvy",
+                "start": 96,
+                "url": "https://t.co/cVptnFa5Zw"
+              }
+            ]
+          }
+        },
+        "id": "1284002457186516993",
+        "is_identity_verified": false,
+        "location": "禁止AI、无授权转载、商用",
+        "most_recent_tweet_id": "2115274561948377117",
+        "name": "羽宮みこ🌙",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1284002457186516993/1791857554",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109663403191209984/OwnO0vFs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29257,
+          "following_count": 301,
+          "like_count": 2265,
+          "listed_count": 142,
+          "media_count": 1124,
+          "tweet_count": 2499
+        },
+        "url": "",
+        "username": "hamiyamiko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
