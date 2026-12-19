@@ -1,7 +1,7 @@
 {
   "name": "Kanataqかなたく＊滅3rd BOT",
   "username": "@Kanataqqq0221",
-  "bio": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16139丨內容混亂丨🔞垢@Kanataqqq9178丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
+  "bio": "=神月/Kanataqかなたく丨♀丨17歲の音ゲーマ、音ゲー関連のイラストを描いてるよ^^丨AI學習禁止🚫｜スシロー賽高丨中文&日本語⭕️英語❌丨maimaiでらっくす16179丨內容混亂丨OC相關投稿➡️#Kam1zuk1_art\nご主人@sanwenyuynewnas",
   "location": "三文魚の部屋",
   "link": "https://www.pixiv.net/users/120006350",
   "avatar": "avatar/avatar.jpg",
@@ -10,23 +10,18 @@
   "bio_entities": {
     "hashtags": [
       {
-        "end": 125,
-        "start": 112,
+        "end": 116,
+        "start": 103,
         "tag": "Kam1zuk1_art"
       }
     ],
     "mentions": [
       {
-        "end": 103,
-        "start": 89,
-        "username": "Kanataqqq9178"
-      },
-      {
-        "end": 145,
-        "start": 129,
+        "end": 136,
+        "start": 120,
         "username": "sanwenyuynewnas"
       }
     ]
   },
-  "_avatar_source": "https://pbs.twimg.com/profile_images/2099279016662532096/UAny72Di_normal.jpg"
+  "_avatar_source": "https://pbs.twimg.com/profile_images/2112889340917682176/PjH1VibV_normal.jpg"
 }
